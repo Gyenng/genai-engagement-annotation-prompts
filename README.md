@@ -1,27 +1,25 @@
-# GenAI-assisted Engagement Annotation Prompts
+# Annotating Engagement in V-that Constructions with Generative AI
 
-This repository contains the prompts used in the study comparing
-Full-System Annotation (FSA) and Category-Specific Annotation (CSA)
-for theory-driven annotation of Engagement in V-that constructions.
+This repository accompanies the study comparing Full-System Annotation (FSA) and Category-Specific Annotation (CSA) for Engagement in V-that constructions. The study evaluates seven Engagement categories on 424 Targets across three runs per workflow.
 
-## Repository structure
+## Online supplement
 
-- `Full_System_Baseline.md`
-  - Full-System Annotation (FSA) prompt containing the seven Engagement categories examined in the study.
+[Browse the supplementary files](online-supplement/) or [download all eight CSV files as a ZIP](https://raw.githubusercontent.com/Gyenng/genai-engagement-annotation-prompts/main/online-supplement/online_appendix_20261120.zip).
 
-- `acknowledge.md`
-- `concur.md`
-- `counter.md`
-- `distance.md`
-- `endorse.md`
-- `entertain.md`
-- `pronounce.md`
-  - Category-Specific Annotation (CSA) prompts for the seven Engagement categories examined in the study.
+| File | Contents |
+| --- | --- |
+| [`gold_labels.csv`](online-supplement/gold_labels.csv) | Gold Standard category labels for each Target. |
+| [`predictions_by_run.csv`](online-supplement/predictions_by_run.csv) | Presence/absence judgments by Target, category, workflow, and run. The `custom_id` column links these predictions to the Gold Standard labels. |
+| [`performance_by_run.csv`](online-supplement/performance_by_run.csv) | Category-level scores and TP, FP, FN, and TN counts for each run. |
+| [`performance_aggregate.csv`](online-supplement/performance_aggregate.csv) | Macro- and micro-averaged performance by workflow and run. |
+| [`span_agreement_by_run.csv`](online-supplement/span_agreement_by_run.csv) | Exact span matches and other span outcomes for Target–category pairs judged positive by both the model and the Gold Standard. |
+| [`fluctuation_cases.csv`](online-supplement/fluctuation_cases.csv) | Cases with variation across runs in category presence or span selection. |
+| [`validation_summary.csv`](online-supplement/validation_summary.csv) | Target recovery and output-validation summaries. |
+| [`token_usage.csv`](online-supplement/token_usage.csv) | Request counts and input and output token usage, including resubmissions. |
 
-## Notes
-Other experimental materials are not publicly deposited because they
-contain source text extracted from published research articles and are
-therefore subject to copyright restrictions.
+The supplementary files omit source sentences and instance-level span strings. The source texts were drawn from published research articles and are subject to copyright. For further information, please contact the authors.
 
-For further information, please contact the authors.
+## Annotation prompts
 
+- **Full-System Annotation (FSA)** — [`Full_System_Baseline.md`](Full_System_Baseline.md) covers all seven categories in a single prompt.
+- **Category-Specific Annotation (CSA)** — One prompt per category, for [ACKNOWLEDGE](acknowledge.md), [CONCUR](concur.md), [COUNTER](counter.md), [DISTANCE](distance.md), [ENDORSE](endorse.md), [ENTERTAIN](entertain.md), and [PRONOUNCE](pronounce.md).
